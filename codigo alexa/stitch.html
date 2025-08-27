@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>🌸 Para Ti 💙</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      padding: 30px;
+      background: rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(5px);
+      border-bottom: 3px solid #6a8dff;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      color: #3a4aff;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .stitch {
+      width: 200px;
+      margin: 20px auto;
+      animation: bounce 3s infinite;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .gallery img, .gallery video {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover, .gallery video:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      padding: 20px;
+      margin-top: 20px;
+      background: rgba(255, 255, 255, 0.3);
+      font-size: 1.2em;
+    }
+
+    /* Animaciones */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>💙 Una sorpresa especial para ti 💙</h1>
+  </header>
+
+  <!-- Stitch -->
+  <img src="https://i.pinimg.com/originals/5d/1b/5a/5d1b5a62f1eae3a7e7e4f9b0a5735b56.png" 
+       alt="Stitch" class="stitch">
+
+  <!-- Galería de fotos -->
+  <div class="gallery">
+    <img src="foto1.jpg" alt="Foto1">
+    <img src="foto2.jpg" alt="Foto2">
+    <img src="foto3.jpg" alt="Foto3">
+    <img src="foto4.jpg" alt="Foto4">
+    <img src="foto5.jpg" alt="Foto5">
+    <img src="foto6.jpg" alt="Foto6">
+    <img src="foto7.jpg" alt="Foto7">
+    <img src="foto8.jpg" alt="Foto8">
+    <img src="foto9.jpg" alt="Foto9">
+    <img src="foto10.jpg" alt="Foto10">
+    <img src="foto11.jpg" alt="Foto11">
+
+    <!-- Video -->
+    <video controls>
+      <source src="video.mp4" type="video/mp4">
+      Tu navegador no soporta video 😢
+    </video>
+  </div>
+
+  <footer>
+    🌸 Con cariño, siempre pensando en ti 🌸
+  </footer>
+</body>
+</html>
